@@ -1,30 +1,30 @@
 {
+  "publisher": "StarWhisper",
+  "appExecutable": "StarWhisper.exe",
+  "minBootstrapperVersion": "1.0.0",
+  "disabled": false,
+  "installPath": "StarWhisper",
   "options": [
     {
-      "size": 913105452,
-      "id": "base",
-      "default": true,
-      "sha256": "be8c1154c1fee9c7b98b5c2fbf554af3252c569e11d15675b5450295c5fb68ce",
-      "url": "https://starwhisper.ai/downloads/StarWhisper-Core-Base-v13326.zip",
-      "name": "Base Installation",
-      "badge": "Recommended",
+      "size": 913109355,
       "description": "Standard install (~871 MB). Faster setup; high-quality models download automatically after install.",
-      "packageType": "base"
+      "packageType": "base",
+      "badge": "Recommended",
+      "default": true,
+      "id": "base",
+      "sha256": "d3ecebdd08b0160c52cda79c949772815e6e2653b758d43876a09cb03722096e",
+      "url": "https://starwhisper.ai/downloads/StarWhisper-Core-Base-v13327.zip",
+      "name": "Base Installation"
     },
     {
-      "sha256": "0a80ad066121bbefab457a7e1c99ca37a7f23bbe2dc7440a4cca12307b1ad814",
       "name": "Full Installation",
-      "url": "https://starwhisper.ai/downloads/StarWhisper-Core-Full-v13326.zip",
       "packageType": "full",
-      "size": 2616789452,
       "description": "Everything bundled: NVIDIA GPU acceleration + all models (~2496 MB). Larger download.",
-      "id": "full"
+      "size": 2616793355,
+      "sha256": "e35ed97d0b92a3ef3f45b2bf3fd1e91cdde207ca891f659d73c920287d0b933e",
+      "id": "full",
+      "url": "https://starwhisper.ai/downloads/StarWhisper-Core-Full-v13327.zip"
     }
   ],
-  "disabled": false,
-  "minBootstrapperVersion": "1.0.0",
-  "version": "1.3.326",
-  "installPath": "StarWhisper",
-  "appExecutable": "StarWhisper.exe",
-  "publisher": "StarWhisper"
+  "version": "1.3.327"
 }
